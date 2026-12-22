@@ -1,2 +1,2 @@
 # CLAUS-AI
-Aqui é um rede social 
+Aqui é um IA (BASEADA EM GEMINI API)
